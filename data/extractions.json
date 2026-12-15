@@ -1,0 +1,283 @@
+{
+  "hypothesis": {
+    "id": "ER",
+    "name": "Enemy release hypothesis",
+    "definition": "The absence of enemies in the exotic range is a cause of invasion success.",
+    "source": "Hi Knowledge invasion biology hypothesis network (Jeschke & Heger 2018), https://v2020.hi-knowledge.org/invasion-biology/"
+  },
+
+  "studies": [
+    {
+      "id": "sheath2015",
+      "short_label": "Sheath et al. 2015 — seven non-native fishes, England & Wales",
+      "citation": {
+        "authors": "Sheath DJ, Williams CF, Reading AJ, Britton JR",
+        "year": 2015,
+        "title": "Parasites of non-native freshwater fishes introduced into England and Wales suggest enemy release and parasite acquisition",
+        "journal": "Biological Invasions",
+        "volume": "17",
+        "pages": "2235–2246",
+        "doi": "10.1007/s10530-015-0857-8",
+        "open_access": true,
+        "license": "CC BY 4.0"
+      },
+      "pdf": {"file": "papers/sheath2015_ccby.pdf", "first_printed_page": 2235},
+
+      "hik": {
+        "in_sheet": true,
+        "rows": [
+          {"excel_row": 241, "code": "HAI", "node": "ER.release", "verdict": "Supported"}
+        ]
+      },
+
+      "hoh_node": {
+        "id": "ER.release",
+        "justification": "Only the presence of parasite taxa was recorded. Infection levels, host condition and invasion success were not measured, so the study tests whether invaders lost enemies, not whether that loss improved their performance.",
+        "quote": "it could not be assessed whether these infections were likely to be having sufficient sub-lethal consequences in the non-native fish",
+        "loc": {"page": 2240, "section": "Discussion"}
+      },
+
+      "H": {
+        "statement": "Non-native freshwater fishes lose most of their native-range parasites when introduced (enemy release), pick up local parasites (potential spill-back), and do not pass introduced parasites to native fish (spill-over).",
+        "framing": {
+          "quote": "The ‘Enemy Release Hypothesis’ predicts that the parasite loss experienced by non-native species will enhance their ability to establish and invade",
+          "loc": {"page": 2236, "section": "Introduction"}
+        },
+        "tested_claims": [
+          {
+            "claim": "Enemy release, parasite spill-over and parasite spill-back are examined together.",
+            "quote": "These outputs were then discussed in relation to enemy release, parasite spillover and parasite spillback processes.",
+            "loc": {"page": 2236, "section": "Introduction"}
+          }
+        ],
+        "interpretation": {
+          "text": "The authors link the observed parasite loss to establishment success, which the data do not test.",
+          "quote": "enemy release could provide some partial explanations for the survival and establishment success of some non-native fishes in England and Wales",
+          "loc": {"page": 2243, "section": "Discussion"}
+        }
+      },
+
+      "O": {
+        "design": ["biogeographic", "community"],
+        "comparisons": [
+          {
+            "text": "Biogeographic: each non-native fish in its native range (literature) vs its introduced range (surveys).",
+            "quote": "compare the diversity and characteristics (internal/external attachment; specialist/generalist) of the parasite fauna of non-native fishes between freshwaters in the introduced range and their native ranges",
+            "loc": {"page": 2236, "section": "Introduction (objectives)"}
+          },
+          {
+            "text": "Community: non-native fish vs the native fish living in the same waters in England and Wales.",
+            "quote": "compare them to the diversity and characteristics of the parasites present in the native fish of the host communities",
+            "loc": {"page": 2236, "section": "Introduction (objectives)"}
+          }
+        ],
+        "enemy_type": "parasites",
+        "enemy_specificity": "both",
+        "response_variables": [
+          {
+            "name": "Parasite richness per population",
+            "definition": "Number of parasite species (and genera) per fish population, divided by study effort where effort mattered.",
+            "unit": "species (genera) per population",
+            "quote": "the data were corrected by dividing the number of parasite species (and genera) in each range by the number of studies or populations",
+            "loc": {"page": 2238, "section": "Methods: Data analyses"}
+          },
+          {
+            "name": "Native-range parasites retained",
+            "definition": "How many of a fish's native-range parasite species were also recorded in England and Wales.",
+            "unit": "species; % of native-range fauna",
+            "quote": "the number of these native parasites recorded in the ‘Introduced’ range (England and Wales)",
+            "loc": {"page": 2237, "section": "Methods", "table": "Table 1"}
+          },
+          {
+            "name": "Parasite traits per population",
+            "definition": "Numbers of internal, external, specialist and generalist parasite species per population.",
+            "unit": "species per population",
+            "quote": "the mean numbers of internal, external, specialist and generalist parasite species per population were tested between the ranges and groups using Mann–Whitney U tests",
+            "loc": {"page": 2239, "section": "Methods: Data analyses"}
+          }
+        ],
+        "not_measured": [
+          {
+            "text": "Prevalence and abundance of infection (only presence/absence of each parasite).",
+            "quote": "the data recorded in these surveys was the presence of the parasites, but not their prevalence",
+            "loc": {"page": 2238, "section": "Methods: Data collection"}
+          }
+        ],
+        "sampling": [
+          {
+            "text": "Introduced range: Environment Agency health-check surveys, 2005–2013.",
+            "quote": "parasite surveys completed by the Environment Agency between 2005 and 2013",
+            "loc": {"page": 2238, "section": "Methods: Data collection"}
+          },
+          {
+            "text": "Native fish included only when at least 10 individuals per species were examined.",
+            "quote": "data were only included where the minimum sample sizes per native fish species was 10 individuals",
+            "loc": {"page": 2238, "section": "Methods: Data collection"}
+          },
+          {
+            "text": "Native range: parasite lists from published studies (10–25 studies per fish species, Table 1).",
+            "quote": "collated from literature using searches completed in Web of Science, and supplemented by Google Scholar",
+            "loc": {"page": 2238, "section": "Methods: Data collection"}
+          }
+        ],
+        "statistics": [
+          {
+            "text": "Linear regression of parasites per population (introduced vs native range, or non-native vs native fish); equality rejected if the slope b differs from 1.0.",
+            "quote": "The null hypothesis was rejected when b was significantly different to 1.0 and vice versa, based on its 95 % confidence limits",
+            "loc": {"page": 2238, "section": "Methods: Data analyses"}
+          }
+        ],
+        "measures_performance": false
+      },
+
+      "C": {
+        "invaders": [
+          "Silurus glanis (European catfish)",
+          "Lepomis gibbosus (pumpkinseed)",
+          "Pseudorasbora parva (topmouth gudgeon)",
+          "Leucaspius delineatus (sunbleak)",
+          "Ameiurus melas (black bullhead)",
+          "Rhodeus amarus (bitterling)",
+          "Pimephales promelas (fathead minnow)"
+        ],
+        "natives": [
+          "Scardinius erythropthalmus", "Cyprinus carpio", "Perca fluviatilis", "Barbus barbus",
+          "Anguilla anguilla", "Abramis brama", "Squalius cephalus", "Leuciscus leuciscus",
+          "Rutilus rutilus", "Tinca tinca", "Carassius carassius", "Esox lucius",
+          "Gobio gobio", "Gasterosteus aculeatus", "Gymnocephalus cernus"
+        ],
+        "enemies": "Fish parasites detectable by routine post-mortem microscopy (myxosporidia excluded).",
+        "locations": [
+          {
+            "name": "Lowland lentic waters, England and Wales",
+            "role": "invaded range",
+            "lat": null, "lon": null, "coord_source": "none",
+            "quote": "their precise locations cannot be revealed due to business confidentiality reasons",
+            "loc": {"page": 2238, "section": "Methods: Data collection"}
+          },
+          {
+            "name": "River Great Ouse, Eastern England (bitterling only)",
+            "role": "invaded range",
+            "lat": null, "lon": null, "coord_source": "none",
+            "quote": "With the exception of R. amarus from the River Great Ouse in Eastern England",
+            "loc": {"page": 2238, "section": "Methods: Data collection"}
+          }
+        ],
+        "habitat": {
+          "text": "Lentic waters (lakes and ponds) in lowland areas; one river.",
+          "quote": "the waters were all lentic sites located in lowland areas below 200 m altitude",
+          "loc": {"page": 2238, "section": "Methods: Data collection"}
+        },
+        "time_since_invasion": {"not_reported": true},
+        "conditions": [
+          {
+            "factor": "Fish not used in aquaculture, so unlikely to have had anti-parasite treatment.",
+            "quote": "these species are not used in aquaculture in England and Wales",
+            "loc": {"page": 2236, "section": "Methods: Non-native fish species"}
+          },
+          {
+            "factor": "Small, isolated invader populations; two were the only ones in the country and were later eradicated.",
+            "quote": "the A. melas and P. promelas populations used in the study were the only populations present in the countries and both have since been eradicated",
+            "loc": {"page": 2237, "section": "Methods: Non-native fish species"}
+          },
+          {
+            "factor": "Drainage basins isolate fish and their parasites.",
+            "quote": "drainage basins tend to act as biogeographic islands and thus present obstacles to natural fish migration",
+            "loc": {"page": 2236, "section": "Introduction"}
+          }
+        ]
+      },
+
+      "E": {
+        "author_verdict": {
+          "quote": "the non-native fishes in England and Wales showed evidence of enemy release, acquired new parasites following introduction providing potential for spill-back",
+          "loc": {"page": 2235, "section": "Abstract"}
+        },
+        "our_classification": "mixed",
+        "rationale": "Supports the loss of native-range parasites (8.5% retained). But after acquiring local parasites the invaders carry as many parasite species as in their native range and as the native fish around them, so no net release is shown.",
+        "key_results": [
+          {
+            "label": "Native-range parasites retained",
+            "finding": "16 of 188 native-range parasite species (8.5%) were found in the introduced populations.",
+            "direction": "supports",
+            "quote": "only 8.5 % of the native parasite species recorded in both ranges",
+            "loc": {"page": 2239, "section": "Results", "table": "Table 1"},
+            "data": [
+              {"species": "Silurus glanis", "native_range_species": 54, "retained": 6},
+              {"species": "Lepomis gibbosus", "native_range_species": 34, "retained": 3},
+              {"species": "Pseudorasbora parva", "native_range_species": 13, "retained": 0},
+              {"species": "Leucaspius delineatus", "native_range_species": 11, "retained": 2},
+              {"species": "Ameiurus melas", "native_range_species": 15, "retained": 0},
+              {"species": "Rhodeus amarus", "native_range_species": 42, "retained": 4},
+              {"species": "Pimephales promelas", "native_range_species": 19, "retained": 1}
+            ]
+          },
+          {
+            "label": "Specialist parasites lost",
+            "finding": "Fewer specialist parasite species per population in the introduced range.",
+            "stat": "Mann–Whitney Z = −2.86, P < 0.01",
+            "direction": "supports",
+            "quote": "mean number of specialist parasite species per population between the ranges (Mann–Whitney U Test: Z = -2.86",
+            "loc": {"page": 2239, "section": "Results"}
+          },
+          {
+            "label": "All parasites: introduced vs native range",
+            "finding": "Counting acquired local parasites too, parasites per population did not differ between ranges.",
+            "stat": "species b = 0.21, 95% CI −0.81 to 1.22 (L. delineatus omitted)",
+            "direction": "neutral",
+            "quote": "resulted in non-significant differences in overall mean numbers of parasites per populations between the two ranges",
+            "loc": {"page": 2235, "section": "Abstract", "figure": "Fig. 1b"}
+          },
+          {
+            "label": "Non-native vs sympatric native fish",
+            "finding": "Parasite species per population did not differ between non-native fish and the native fish around them.",
+            "stat": "b = 0.51, P = 0.51; 95% CI −2.56 to 3.58",
+            "direction": "neutral",
+            "quote": "the gradient of the regression line was not significantly different to zero (b = 0.51, P = 0.51) and 1.0",
+            "loc": {"page": 2240, "section": "Results", "figure": "Fig. 2", "table": "Table 3"}
+          },
+          {
+            "label": "Parasites acquired locally",
+            "finding": "The seven parasites shared with native fish were all local generalists picked up by the invaders.",
+            "direction": "neutral",
+            "quote": "these were all generalist parasites native to England and Wales that had been acquired by the non-native fish",
+            "loc": {"page": 2240, "section": "Discussion"}
+          },
+          {
+            "label": "No spill-over",
+            "finding": "No introduced parasite was found in native fish.",
+            "direction": "neutral",
+            "quote": "There was no evidence that parasite spillover had occurred in any of the studied fish communities in the introduced range",
+            "loc": {"page": 2240, "section": "Discussion"}
+          }
+        ],
+        "limitations": [
+          {
+            "text": "Few populations, so low statistical power.",
+            "quote": "Some caution in these conclusions is warranted due to the relatively low numbers of populations that could be studied",
+            "loc": {"page": 2242, "section": "Discussion"}
+          },
+          {
+            "text": "Infection intensity could not be compared, which Lacerda et al. (2013) argue matters as much as parasite counts.",
+            "quote": "this aspect could not be assessed here due to the absence of data on parasite prevalence and abundance",
+            "loc": {"page": 2242, "section": "Discussion"}
+          },
+          {
+            "text": "Microscopy misses intracellular pathogens.",
+            "quote": "these are unlikely to detect intra-cellular pathogens such as Sphaerothecum destruens that is hosted by P. parva",
+            "loc": {"page": 2243, "section": "Discussion"}
+          }
+        ]
+      },
+
+      "verified": false,
+      "notes": [
+        "The Hi Knowledge sheet codes this study only as HAI (native vs invaded range). The paper also compares non-native with sympatric native fish (Table 3, Fig. 2), a community-scale test the sheet does not record.",
+        "Gap between H and O: the introduction frames ERH as parasite loss enhancing establishment, and the conclusion links release to establishment success, but only parasite presence was recorded. The study therefore tests ER.release, not ER.performance.",
+        "Native-range data are literature parasite lists (10–25 studies per species); introduced-range data are mostly Environment Agency surveys. Richness was divided by study effort to make the ranges comparable."
+      ]
+    }
+  ],
+
+  "differences": []
+}

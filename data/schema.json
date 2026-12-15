@@ -1,0 +1,218 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "H-O-C-E extractions for the Enemy Release Hypothesis",
+  "description": "One record per study: Hypothesis, Operationalization, Context, Evidence. Every extracted value carries a short verbatim quote and its location in the paper.",
+  "type": "object",
+  "required": ["hypothesis", "studies", "differences"],
+  "properties": {
+    "hypothesis": {
+      "type": "object",
+      "required": ["id", "name", "definition", "source"],
+      "properties": {
+        "id": {"type": "string"},
+        "name": {"type": "string"},
+        "definition": {"type": "string"},
+        "source": {"type": "string"}
+      }
+    },
+    "studies": {"type": "array", "items": {"$ref": "#/$defs/study"}},
+    "differences": {"type": "array", "items": {"$ref": "#/$defs/difference"}}
+  },
+
+  "$defs": {
+    "nodeId": {
+      "enum": ["ER", "ER.release", "ER.release.specialist", "ER.release.generalist",
+               "ER.performance", "ER.performance.generalist"]
+    },
+
+    "loc": {
+      "description": "Where the value is found. page = printed journal page.",
+      "type": "object",
+      "required": ["page", "section"],
+      "properties": {
+        "page": {"type": "integer"},
+        "section": {"type": "string"},
+        "figure": {"type": ["string", "null"]},
+        "table": {"type": ["string", "null"]}
+      },
+      "additionalProperties": false
+    },
+
+    "evidenced": {
+      "description": "A value backed by a verbatim quote (max 25 words) and its location.",
+      "type": "object",
+      "required": ["quote", "loc"],
+      "properties": {
+        "quote": {"type": "string", "minLength": 1},
+        "loc": {"$ref": "#/$defs/loc"}
+      }
+    },
+
+    "study": {
+      "type": "object",
+      "required": ["id", "citation", "pdf", "hik", "hoh_node", "H", "O", "C", "E", "verified"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[a-z]+[0-9]{4}$"},
+        "short_label": {"type": "string"},
+
+        "citation": {
+          "type": "object",
+          "required": ["authors", "year", "title", "journal", "volume", "pages", "doi", "open_access"],
+          "properties": {
+            "authors": {"type": "string"},
+            "year": {"type": "integer"},
+            "title": {"type": "string"},
+            "journal": {"type": "string"},
+            "volume": {"type": "string"},
+            "pages": {"type": "string"},
+            "doi": {"type": "string", "pattern": "^10\\."},
+            "open_access": {"type": "boolean"},
+            "license": {"type": ["string", "null"]}
+          }
+        },
+
+        "pdf": {
+          "description": "Local PDF used for the verbatim-quote check (not committed unless open access).",
+          "type": "object",
+          "required": ["file", "first_printed_page"],
+          "properties": {
+            "file": {"type": "string"},
+            "first_printed_page": {"type": "integer"}
+          }
+        },
+
+        "hik": {
+          "description": "How the Hi Knowledge expert sheet classifies this study.",
+          "type": "object",
+          "required": ["in_sheet", "rows"],
+          "properties": {
+            "in_sheet": {"type": "boolean"},
+            "rows": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": ["excel_row", "code", "node", "verdict"],
+                "properties": {
+                  "excel_row": {"type": "integer"},
+                  "code": {"type": "string"},
+                  "node": {"$ref": "#/$defs/nodeId"},
+                  "verdict": {"enum": ["Supported", "Questioned", "Undecided"]}
+                }
+              }
+            }
+          }
+        },
+
+        "hoh_node": {
+          "description": "The deepest hierarchy node the study's measurements actually test.",
+          "allOf": [{"$ref": "#/$defs/evidenced"}],
+          "required": ["id", "justification"],
+          "properties": {
+            "id": {"$ref": "#/$defs/nodeId"},
+            "secondary": {"type": "array", "items": {"$ref": "#/$defs/nodeId"}},
+            "justification": {"type": "string"}
+          }
+        },
+
+        "H": {
+          "type": "object",
+          "required": ["statement", "framing", "tested_claims"],
+          "properties": {
+            "statement": {"type": "string"},
+            "framing": {"$ref": "#/$defs/evidenced"},
+            "tested_claims": {"type": "array", "items": {"$ref": "#/$defs/evidenced"}}
+          }
+        },
+
+        "O": {
+          "type": "object",
+          "required": ["design", "comparisons", "enemy_type", "enemy_specificity",
+                       "response_variables", "not_measured", "sampling", "statistics", "measures_performance"],
+          "properties": {
+            "design": {"type": "array", "items": {"enum": ["biogeographic", "community", "temporal", "experimental"]}},
+            "comparisons": {"type": "array", "items": {"$ref": "#/$defs/evidenced"}},
+            "enemy_type": {"type": "string"},
+            "enemy_specificity": {"enum": ["specialist", "generalist", "both", "unspecified"]},
+            "response_variables": {"type": "array", "items": {"$ref": "#/$defs/evidenced"}},
+            "not_measured": {"type": "array", "items": {"$ref": "#/$defs/evidenced"}},
+            "sampling": {"type": "array", "items": {"$ref": "#/$defs/evidenced"}},
+            "statistics": {"type": "array", "items": {"$ref": "#/$defs/evidenced"}},
+            "measures_performance": {"type": "boolean"}
+          }
+        },
+
+        "C": {
+          "type": "object",
+          "required": ["invaders", "natives", "enemies", "locations", "habitat", "time_since_invasion", "conditions"],
+          "properties": {
+            "invaders": {"type": "array", "items": {"type": "string"}},
+            "natives": {"type": "array", "items": {"type": "string"}},
+            "enemies": {"type": "string"},
+            "locations": {
+              "type": "array",
+              "items": {
+                "allOf": [{"$ref": "#/$defs/evidenced"}],
+                "required": ["name", "role", "lat", "lon", "coord_source"],
+                "properties": {
+                  "name": {"type": "string"},
+                  "role": {"enum": ["native range", "invaded range"]},
+                  "lat": {"type": ["number", "null"]},
+                  "lon": {"type": ["number", "null"]},
+                  "coord_source": {"enum": ["paper", "approx", "none"]}
+                }
+              }
+            },
+            "habitat": {"$ref": "#/$defs/evidenced"},
+            "time_since_invasion": {
+              "oneOf": [
+                {"$ref": "#/$defs/evidenced"},
+                {"type": "object", "required": ["not_reported"], "properties": {"not_reported": {"const": true}}}
+              ]
+            },
+            "conditions": {"type": "array", "items": {"$ref": "#/$defs/evidenced"}}
+          }
+        },
+
+        "E": {
+          "type": "object",
+          "required": ["author_verdict", "our_classification", "rationale", "key_results", "limitations"],
+          "properties": {
+            "author_verdict": {"$ref": "#/$defs/evidenced"},
+            "our_classification": {"enum": ["supports", "questions", "neutral", "mixed"]},
+            "rationale": {"type": "string"},
+            "key_results": {
+              "type": "array",
+              "items": {
+                "allOf": [{"$ref": "#/$defs/evidenced"}],
+                "required": ["label", "finding", "direction"],
+                "properties": {
+                  "label": {"type": "string"},
+                  "finding": {"type": "string"},
+                  "stat": {"type": "string"},
+                  "direction": {"enum": ["supports", "questions", "neutral"]}
+                }
+              }
+            },
+            "limitations": {"type": "array", "items": {"$ref": "#/$defs/evidenced"}}
+          }
+        },
+
+        "verified": {"type": "boolean"},
+        "notes": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+
+    "difference": {
+      "type": "object",
+      "required": ["id", "dimension", "aspect", "values", "class", "rationale"],
+      "properties": {
+        "id": {"type": "string"},
+        "dimension": {"enum": ["H", "O", "C", "E"]},
+        "aspect": {"type": "string"},
+        "values": {"type": "object", "additionalProperties": {"type": "string"}},
+        "class": {"enum": ["measurement", "meaning"]},
+        "rationale": {"type": "string"}
+      }
+    }
+  }
+}
