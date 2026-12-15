@@ -1,0 +1,11 @@
+papers/*.pdf
+!papers/*_ccby.pdf
+.DS_Store
+__pycache__/
+
+# Private working notes (kept local, not part of the submission)
+CLAUDE.md
+.claude/
+docs/*
+!docs/METHODOLOGY.md
+!docs/AI_USE.md
