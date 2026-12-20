@@ -203,15 +203,23 @@
     },
 
     "difference": {
+      "description": "One way the studies differ. measurement = same claim, tested differently; meaning = a different claim is tested.",
       "type": "object",
-      "required": ["id", "dimension", "aspect", "values", "class", "rationale"],
+      "required": ["id", "dimension", "aspect", "values", "class", "rationale", "fields"],
       "properties": {
         "id": {"type": "string"},
         "dimension": {"enum": ["H", "O", "C", "E"]},
         "aspect": {"type": "string"},
         "values": {"type": "object", "additionalProperties": {"type": "string"}},
         "class": {"enum": ["measurement", "meaning"]},
-        "rationale": {"type": "string"}
+        "rationale": {"type": "string"},
+        "caveat": {"type": "string"},
+        "fields": {
+          "description": "Paths to the extracted values behind this row, e.g. sheath2015.O.comparisons[0].",
+          "type": "array",
+          "minItems": 1,
+          "items": {"type": "string"}
+        }
       }
     }
   }

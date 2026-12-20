@@ -8,6 +8,8 @@ Checks
      appear on the cited page (ignoring case, whitespace, hyphens, quote
      marks and ligatures). PDFs that are not open access are not in the
      repository, so this check is skipped for them on other machines.
+  4. Differences: each row covers every study, and each path in "fields"
+     points to an existing value.
 
 Usage:
     python scripts/validate.py          (requires: pip install jsonschema; pdftotext from poppler-utils)
@@ -87,6 +89,27 @@ def check_study(study, errors, warnings):
     return checked
 
 
+def resolve(studies, path):
+    """Follow a path such as 'sheath2015.O.comparisons[0]'; raises if it does not exist."""
+    study_id, *keys = re.findall(r"\w+", path)
+    node = studies[study_id]
+    for key in keys:
+        node = node[int(key)] if isinstance(node, list) else node[key]
+    return node
+
+
+def check_differences(data, errors):
+    studies = {study["id"]: study for study in data["studies"]}
+    for row in data["differences"]:
+        if set(row["values"]) != set(studies):
+            errors.append(f"difference {row['id']}: values must cover every study")
+        for path in row["fields"]:
+            try:
+                resolve(studies, path)
+            except (KeyError, IndexError, ValueError, TypeError):
+                errors.append(f"difference {row['id']}: unknown field {path}")
+
+
 def main():
     data = json.loads(DATA_FILE.read_text(encoding="utf-8"))
     schema = json.loads(SCHEMA_FILE.read_text(encoding="utf-8"))
@@ -97,6 +120,9 @@ def main():
     for study in data["studies"]:
         n = check_study(study, errors, warnings)
         print(f"{study['id']}: {n} quotes verified against the PDF")
+
+    check_differences(data, errors)
+    print(f"{len(data['differences'])} differences checked")
 
     for w in warnings:
         print("WARNING", w)
