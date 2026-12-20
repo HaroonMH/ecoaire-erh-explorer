@@ -276,6 +276,560 @@
         "Gap between H and O: the introduction frames ERH as parasite loss enhancing establishment, and the conclusion links release to establishment success, but only parasite presence was recorded. The study therefore tests ER.release, not ER.performance.",
         "Native-range data are literature parasite lists (10–25 studies per species); introduced-range data are mostly Environment Agency surveys. Richness was divided by study effort to make the ranges comparable."
       ]
+    },
+
+    {
+      "id": "lacerda2013",
+      "short_label": "Lacerda et al. 2013 — tucunaré (Cichla piquiti), Brazil",
+      "citation": {
+        "authors": "Lacerda ACF, Takemoto RM, Poulin R, Pavanelli GC",
+        "year": 2013,
+        "title": "Parasites of the fish Cichla piquiti (Cichlidae) in native and invaded Brazilian basins: release not from the enemy, but from its effects",
+        "journal": "Parasitology Research",
+        "volume": "112",
+        "pages": "279–288",
+        "doi": "10.1007/s00436-012-3135-z",
+        "open_access": false,
+        "license": null
+      },
+      "pdf": {"file": "papers/lacerda2013.pdf", "first_printed_page": 279},
+
+      "hik": {
+        "in_sheet": true,
+        "rows": [
+          {"excel_row": 182, "code": "ANI", "node": "ER.release", "verdict": "Undecided"},
+          {"excel_row": 183, "code": "HAI", "node": "ER.release", "verdict": "Questioned"},
+          {"excel_row": 184, "code": "P HA", "node": "ER.performance", "verdict": "Supported"}
+        ]
+      },
+
+      "hoh_node": {
+        "id": "ER.performance",
+        "secondary": ["ER.release"],
+        "justification": "Besides counting parasites, the study tests whether infection lowers host body condition, and whether it does so less in the invaded range.",
+        "quote": "in addition to differences in parasite numbers, we examined the relationships between parasite infection and the condition factor of the host",
+        "loc": {"page": 280, "section": "Introduction"}
+      },
+
+      "H": {
+        "statement": "In the invaded Paraná River, the introduced tucunaré has fewer parasites, or suffers less from them, than in its native Tocantins River and than native predatory fish.",
+        "framing": {
+          "quote": "introduced species have escaped from their native enemies, including parasites",
+          "loc": {"page": 279, "section": "Abstract"}
+        },
+        "tested_claims": [
+          {
+            "claim": "Invaders carry fewer parasites and/or lose less body condition to them.",
+            "quote": "C. piquiti hosts from the Paraná River have fewer parasites and/or incur lower reductions in body condition from parasitism",
+            "loc": {"page": 280, "section": "Introduction"}
+          }
+        ],
+        "interpretation": {
+          "text": "The authors redefine release: the invader escapes the parasites' effects, not the parasites.",
+          "quote": "the explanation for the invasion success is not the release from certain enemies per se, but the release from the effect of those enemies",
+          "loc": {"page": 287, "section": "Discussion"}
+        }
+      },
+
+      "O": {
+        "design": ["biogeographic", "community"],
+        "comparisons": [
+          {
+            "text": "Biogeographic: the same species in its native river (Tocantins) vs the invaded river (Paraná).",
+            "quote": "we compared the endoparasite fauna and the condition of C. piquiti between its native environment (Tocantins River) and an environment where the fish was introduced",
+            "loc": {"page": 280, "section": "Introduction"}
+          },
+          {
+            "text": "Community: the invader vs two native predatory fishes in the Paraná River.",
+            "quote": "two fish species native to the Paraná River that are also piscivorous",
+            "loc": {"page": 280, "section": "Introduction"}
+          }
+        ],
+        "enemy_type": "parasites",
+        "enemy_specificity": "both",
+        "response_variables": [
+          {
+            "name": "Infracommunity richness",
+            "definition": "Number of parasite species in one fish.",
+            "unit": "species per fish",
+            "quote": "number of different parasite species per individual fish",
+            "loc": {"page": 280, "section": "Methods: Sampling"}
+          },
+          {
+            "name": "Prevalence",
+            "definition": "Share of fish infected by a given parasite species.",
+            "unit": "% of fish",
+            "quote": "percentage of fish infected by a given parasite species",
+            "loc": {"page": 280, "section": "Methods: Sampling"}
+          },
+          {
+            "name": "Abundance",
+            "definition": "Number of individual parasites per fish; mean intensity (infected fish only) is also reported.",
+            "unit": "parasites per fish",
+            "quote": "number of individual parasites per fish",
+            "loc": {"page": 280, "section": "Methods: Sampling"}
+          },
+          {
+            "name": "Relative condition factor",
+            "definition": "Observed body weight divided by the weight expected for the fish's length. This is the performance measure.",
+            "unit": "ratio",
+            "quote": "the ratio between a fish's observed weight and that predicted by the weight-versus-length regression across all fish in the sample",
+            "loc": {"page": 280, "section": "Methods: Sampling"}
+          }
+        ],
+        "not_measured": [
+          {
+            "text": "External parasites.",
+            "quote": "ectoparasites were not considered in this study",
+            "loc": {"page": 280, "section": "Methods: Sampling"}
+          },
+          {
+            "text": "Body condition of the native predator Hoplias malabaricus.",
+            "quote": "H. malabaricus was not included as no condition data are available for this species",
+            "loc": {"page": 282, "section": "Methods: Data analyses"}
+          }
+        ],
+        "sampling": [
+          {
+            "text": "51 tucunaré: 24 from the native river, 27 from the invaded river.",
+            "quote": "51 C. piquiti were collected, 24 in the Tocantins River and 27 in the Paraná River",
+            "loc": {"page": 280, "section": "Methods: Sampling"}
+          },
+          {
+            "text": "Native predators: 27 fish of each species, taken from earlier studies rather than sampled alongside the invader.",
+            "quote": "Data regarding H. malabaricus and R. vulpinus were derived from a random subset of 27 fish taken from the samples obtained by Almeida",
+            "loc": {"page": 280, "section": "Methods: Sampling"}
+          }
+        ],
+        "statistics": [
+          {
+            "text": "General linear model of body condition on locality, richness, parasite abundances and their interactions.",
+            "quote": "we used a general linear model (GLM) with condition as response variable",
+            "loc": {"page": 281, "section": "Methods: Data analyses"}
+          },
+          {
+            "text": "Mann–Whitney and Kruskal–Wallis tests for invader vs native hosts.",
+            "quote": "The Mann–Whitney test was used to assess differences in the abundances of eye flukes of the family Diplostomidae",
+            "loc": {"page": 282, "section": "Methods: Data analyses"}
+          }
+        ],
+        "measures_performance": true
+      },
+
+      "C": {
+        "invaders": ["Cichla piquiti (tucunaré)"],
+        "natives": ["Hoplias malabaricus", "Raphiodon vulpinus"],
+        "enemies": "Internal parasites: eye flukes and other digeneans, cestodes and nematodes.",
+        "locations": [
+          {
+            "name": "Lajeado reservoir, Tocantins River",
+            "role": "native range",
+            "lat": null, "lon": null, "coord_source": "none",
+            "quote": "Tocantins River, in the Lajeado reservoir",
+            "loc": {"page": 280, "section": "Methods: Sampling", "figure": "Fig. 1"}
+          },
+          {
+            "name": "Itaipu reservoir, Paraná River",
+            "role": "invaded range",
+            "lat": -25.4081, "lon": -54.5889, "coord_source": "paper",
+            "quote": "River, in the Itaipu reservoir",
+            "loc": {"page": 280, "section": "Methods: Sampling", "figure": "Fig. 1"}
+          }
+        ],
+        "habitat": {
+          "text": "Two large river reservoirs, one in each basin.",
+          "quote": "in the Itaipu reservoir",
+          "loc": {"page": 280, "section": "Methods: Sampling"}
+        },
+        "time_since_invasion": {
+          "text": "Introduced in the early 1990s, so roughly 20 years before sampling in March 2010.",
+          "quote": "It was introduced to the Paraná River basin in the early 1990s",
+          "loc": {"page": 280, "section": "Introduction"}
+        },
+        "conditions": [
+          {
+            "factor": "The two rivers were sampled in different seasons.",
+            "quote": "in October 2009 in Tocantins River and March 2010 in Paraná River",
+            "loc": {"page": 280, "section": "Methods: Sampling"}
+          },
+          {
+            "factor": "A related introduced fish, Cichla kelberi, may help the specialist cestodes persist in the Paraná.",
+            "quote": "introduced fish C. kelberi may play an important role in their population dynamics",
+            "loc": {"page": 285, "section": "Discussion: Biogeographical scale"}
+          },
+          {
+            "factor": "The invader was introduced for sport fishing and its meat.",
+            "quote": "its value to sport fishing and its marketable meat",
+            "loc": {"page": 280, "section": "Introduction"}
+          }
+        ]
+      },
+
+      "E": {
+        "author_verdict": {
+          "quote": "introduced fish are not released from their parasites, but may be released from the negative effects of those parasites",
+          "loc": {"page": 282, "section": "Discussion"}
+        },
+        "our_classification": "mixed",
+        "rationale": "Questions release from parasites: parasite richness does not differ between the two rivers, and the parasite communities are very similar. Gives tentative support to release from their effects: one cestode is linked to poorer condition only in the native river. Overall body condition did not differ between rivers.",
+        "key_results": [
+          {
+            "label": "Parasite richness: native vs invaded river",
+            "finding": "Seven parasite species in each river, five of them shared.",
+            "direction": "questions",
+            "quote": "total parasite species richness of C. piquiti did not differ between the invaded environment and the area where the fish is native",
+            "loc": {"page": 284, "section": "Discussion: Biogeographical scale", "table": "Table 1"}
+          },
+          {
+            "label": "Effect of the cestode S. megalodiscus on condition",
+            "finding": "More cestodes went with poorer body condition in the native river only.",
+            "stat": "t = −3.06, P = 0.004",
+            "direction": "supports",
+            "quote": "also correlated negatively with host condition, but only in fish from the native environment",
+            "loc": {"page": 282, "section": "Results", "figure": "Fig. 2e", "table": "Table 1"}
+          },
+          {
+            "label": "Body condition: native vs invaded river",
+            "finding": "Fish were not in better condition in the invaded river.",
+            "direction": "questions",
+            "quote": "there was no significant difference between the condition values of the two populations",
+            "loc": {"page": 286, "section": "Discussion: Biogeographical scale"}
+          },
+          {
+            "label": "Contracaecum larvae: native vs invaded river",
+            "finding": "This nematode was less abundant in the invaded river (mean 2.59 vs 25.67 per fish). The authors attribute such differences largely to the bird hosts, not to enemy release.",
+            "stat": "t = 3.96, P < 0.001",
+            "direction": "supports",
+            "quote": "generally higher in the native environment",
+            "loc": {"page": 282, "section": "Results", "figure": "Fig. 2f", "table": "Table 1"}
+          },
+          {
+            "label": "Contracaecum larvae: invader vs native fish",
+            "finding": "The invader carried as many as the native predators.",
+            "stat": "P = 0.229 (vs H. malabaricus), P = 0.088 (vs R. vulpinus)",
+            "direction": "questions",
+            "quote": "did not differ between native and introduced hosts, only between native hosts",
+            "loc": {"page": 282, "section": "Results", "figure": "Fig. 3a", "table": "Table 2"}
+          },
+          {
+            "label": "Eye flukes: invader vs native fish",
+            "finding": "The native H. malabaricus carried more eye flukes than the invader.",
+            "stat": "U = 1656.5, P = 0.007",
+            "direction": "supports",
+            "quote": "abundance values were significantly higher in the native host H. malabaricus",
+            "loc": {"page": 282, "section": "Results", "figure": "Fig. 3b"}
+          }
+        ],
+        "limitations": [
+          {
+            "text": "One site per range.",
+            "quote": "because this was not possible, our conclusions must be interpreted with caution",
+            "loc": {"page": 284, "section": "Discussion"}
+          },
+          {
+            "text": "The parasite larvae may be different species in the two rivers.",
+            "quote": "we cannot confirm that the same species is parasitizing fish in both rivers",
+            "loc": {"page": 282, "section": "Results"}
+          }
+        ]
+      },
+
+      "verified": false,
+      "notes": [
+        "Our caution, not the authors': S. megalodiscus infected 58% of 24 fish in the native river but only 11% of 27 (about 3 fish) in the invaded river (Table 1, p. 283). The missing effect there may reflect too few infected fish. The authors use that same argument to discount the eye-fluke result (p. 286).",
+        "The sheet scores the performance row as Supported, although mean body condition did not differ between rivers (p. 286). The support rests on the parasite–condition link, not on better performance as such.",
+        "The paper prints the Lajeado latitude as 10°66′55″ S, which is not a valid coordinate (minutes above 59), so no coordinates are recorded for that site.",
+        "The abstract counts nine parasite species and the Results ten; the tenth is a single Sphincterodiplostomum specimen treated as accidental (p. 282)."
+      ]
+    },
+
+    {
+      "id": "gendron2012",
+      "short_label": "Gendron et al. 2012 — round goby, Great Lakes–St. Lawrence",
+      "citation": {
+        "authors": "Gendron AD, Marcogliese DJ, Thomas M",
+        "year": 2012,
+        "title": "Invasive species are less parasitized than native competitors, but for how long? The case of the round goby in the Great Lakes-St. Lawrence Basin",
+        "journal": "Biological Invasions",
+        "volume": "14",
+        "pages": "367–384",
+        "doi": "10.1007/s10530-011-0083-y",
+        "open_access": false,
+        "license": null
+      },
+      "pdf": {"file": "papers/gendron2012.pdf", "first_printed_page": 367},
+
+      "hik": {
+        "in_sheet": true,
+        "rows": [
+          {"excel_row": 167, "code": "ANI", "node": "ER.release", "verdict": "Supported"}
+        ]
+      },
+
+      "hoh_node": {
+        "id": "ER.release",
+        "secondary": ["ER.performance"],
+        "justification": "Both stated questions are about parasite load: is it lower than in native fish, and does it stay low? Body condition is only a side analysis.",
+        "quote": "whether this low level of parasitism was limited to the early phase of the invasion or maintained through time",
+        "loc": {"page": 369, "section": "Introduction"}
+      },
+
+      "H": {
+        "statement": "The introduced round goby is less parasitized than native competitors, but this advantage may fade as it picks up local parasites.",
+        "framing": {
+          "quote": "this escape from parasites and other natural enemies could confer a competitive advantage to certain non-native species",
+          "loc": {"page": 368, "section": "Introduction"}
+        },
+        "tested_claims": [
+          {
+            "claim": "Release relative to native competitors.",
+            "quote": "whether the introduced populations of gobies were less parasitized than fish competitors native to the invaded range",
+            "loc": {"page": 369, "section": "Introduction"}
+          },
+          {
+            "claim": "Release that lasts over time.",
+            "quote": "whether this low level of parasitism was limited to the early phase of the invasion or maintained through time",
+            "loc": {"page": 369, "section": "Introduction"}
+          }
+        ],
+        "interpretation": {
+          "text": "The authors say outright that a competitive advantage from release is hard to demonstrate.",
+          "quote": "The extent to which parasite release actually translates into a competitive advantage remains difficult to demonstrate and quantify",
+          "loc": {"page": 380, "section": "Discussion"}
+        }
+      },
+
+      "O": {
+        "design": ["community", "temporal"],
+        "comparisons": [
+          {
+            "text": "Community: round goby vs two native fishes at three recently invaded river sites.",
+            "quote": "parasitism of the round goby was compared with that of two native co-existing fish",
+            "loc": {"page": 369, "section": "Introduction"}
+          },
+          {
+            "text": "Temporal: round goby in Lake St. Clair in 1994 (published data) vs 2009.",
+            "quote": "Every attempt was made to mirror the sampling design used in 1994",
+            "loc": {"page": 370, "section": "Methods: Temporal change in parasite fauna"}
+          }
+        ],
+        "enemy_type": "parasites",
+        "enemy_specificity": "unspecified",
+        "response_variables": [
+          {
+            "name": "Prevalence",
+            "definition": "Share of fish infected by a given parasite.",
+            "unit": "% of fish",
+            "quote": "Prevalence is the percentage of fish host infected with a particular parasite in a given sample",
+            "loc": {"page": 371, "section": "Methods: Calculations and statistical analyses"}
+          },
+          {
+            "name": "Mean abundance",
+            "definition": "Mean number of parasites per fish, counting uninfected fish.",
+            "unit": "parasites per fish",
+            "quote": "Mean abundance is the mean number of parasites of a given taxon per host in a sample, including uninfected hosts",
+            "loc": {"page": 371, "section": "Methods: Calculations and statistical analyses"}
+          },
+          {
+            "name": "Component community richness",
+            "definition": "Number of parasite taxa in the whole sample of a host species.",
+            "unit": "taxa per sample",
+            "quote": "component community encompasses the assemblage of parasites recovered from the entire sample of a host species",
+            "loc": {"page": 372, "section": "Methods: Calculations and statistical analyses"}
+          },
+          {
+            "name": "Infracommunity richness",
+            "definition": "Mean number of helminth species in one fish.",
+            "unit": "species per fish",
+            "quote": "mean number of helminth species per fish",
+            "loc": {"page": 377, "section": "Results", "figure": "Fig. 4a"}
+          },
+          {
+            "name": "Fulton's condition factor",
+            "definition": "Body weight relative to length cubed. A performance measure, used only in a correlation with parasite abundance.",
+            "unit": "K",
+            "quote": "Fulton’s condition factor (K) was calculated as",
+            "loc": {"page": 372, "section": "Methods: Calculations and statistical analyses"}
+          }
+        ],
+        "not_measured": [
+          {
+            "text": "Native fish over the same 15 years in Lake St. Clair, which would show whether parasites increased in general.",
+            "quote": "Unfortunately, such data do not exist",
+            "loc": {"page": 381, "section": "Discussion"}
+          }
+        ],
+        "sampling": [
+          {
+            "text": "St. Lawrence River: about 30 fish per species at each of three sites, 2007 and 2009.",
+            "quote": "Approximately 30 fish per species per site ranging from 40 to 80 mm",
+            "loc": {"page": 370, "section": "Methods: Comparison with indigenous species", "table": "Table 1"}
+          },
+          {
+            "text": "Lake St. Clair: 42 gobies in 2009, compared with 62 in 1994.",
+            "quote": "A total of 42 round gobies collected following the above-mentioned procedure was frozen for subsequent parasitological examination",
+            "loc": {"page": 371, "section": "Methods: Temporal change in parasite fauna", "table": "Table 3"}
+          }
+        ],
+        "statistics": [
+          {
+            "text": "River sites: ANOVA on rank-transformed data with Tukey–Kramer comparisons.",
+            "quote": "ANOVAs were performed on rank-transformed data, using a normal score transformation instead of standard ranks",
+            "loc": {"page": 372, "section": "Methods: Calculations and statistical analyses"}
+          },
+          {
+            "text": "Lake St. Clair, 1994 vs 2009: t tests, with the 1994 values derived from published summaries.",
+            "quote": "As the original data were not available (Patrick Muzzall, pers. comm.) we worked from summary data presented in the paper",
+            "loc": {"page": 372, "section": "Methods: Calculations and statistical analyses"}
+          }
+        ],
+        "measures_performance": true
+      },
+
+      "C": {
+        "invaders": ["Neogobius melanostomus (round goby)"],
+        "natives": ["Percina caprodes (logperch)", "Notropis hudsonius (spottail shiner)"],
+        "enemies": "Helminth parasites (flukes, acanthocephalans, nematodes, cestodes, monogeneans).",
+        "locations": [
+          {
+            "name": "Îlet Vert, St. Lawrence River",
+            "role": "invaded range",
+            "lat": 45.7072, "lon": -73.4493, "coord_source": "paper",
+            "quote": "we selected three sites along the St. Lawrence River recently invaded by the round goby",
+            "loc": {"page": 369, "section": "Methods: Comparison with indigenous species", "figure": "Fig. 1"}
+          },
+          {
+            "name": "Sorel, St. Lawrence River",
+            "role": "invaded range",
+            "lat": 46.0431, "lon": -73.1471, "coord_source": "paper",
+            "quote": "we selected three sites along the St. Lawrence River recently invaded by the round goby",
+            "loc": {"page": 369, "section": "Methods: Comparison with indigenous species", "figure": "Fig. 1"}
+          },
+          {
+            "name": "Îles de la Paix, St. Lawrence River",
+            "role": "invaded range",
+            "lat": 45.3429, "lon": -73.8494, "coord_source": "paper",
+            "quote": "we selected three sites along the St. Lawrence River recently invaded by the round goby",
+            "loc": {"page": 369, "section": "Methods: Comparison with indigenous species", "figure": "Fig. 1"}
+          },
+          {
+            "name": "Lake St. Clair, Michigan (station 6413 of four)",
+            "role": "invaded range",
+            "lat": 42.6256, "lon": -82.7303, "coord_source": "paper",
+            "quote": "All trawling was conducted from the Michigan Department of Natural Resource",
+            "loc": {"page": 371, "section": "Methods: Temporal change in parasite fauna", "figure": "Fig. 2"}
+          }
+        ],
+        "habitat": {
+          "text": "Shallow river shorelines (St. Lawrence) and a large lake (St. Clair).",
+          "quote": "widespread and abundant in the shallow shorelines sampled in this study",
+          "loc": {"page": 370, "section": "Methods: Comparison with indigenous species"}
+        },
+        "time_since_invasion": {
+          "text": "River sites: within 2 years of first sighting. Lake St. Clair: established since 1990, sampled in 1994 and 2009.",
+          "quote": "sampling was performed within 2 years after first sighting of the species locally",
+          "loc": {"page": 369, "section": "Methods: Comparison with indigenous species"}
+        },
+        "conditions": [
+          {
+            "factor": "The goby and the logperch eat similar prey, so they are potential competitors.",
+            "quote": "significant overlap in the diet composition between gobies and logperch in the St. Lawrence River within the size range examined",
+            "loc": {"page": 373, "section": "Results", "figure": "Fig. 3"}
+          },
+          {
+            "factor": "The lake itself changed between 1994 and 2009 (water level, zebra mussels). The authors consider these unlikely explanations.",
+            "quote": "water levels in the Lake have declined considerably since 1994",
+            "loc": {"page": 381, "section": "Discussion"}
+          }
+        ]
+      },
+
+      "E": {
+        "author_verdict": {
+          "quote": "suggests that the reduced parasitism experienced by an introduced species may be of short duration",
+          "loc": {"page": 377, "section": "Discussion"}
+        },
+        "our_classification": "mixed",
+        "rationale": "Strongly supports release relative to native competitors early in the invasion. Questions whether it lasts: within 15 years, parasite richness per goby in Lake St. Clair rose to near the level of native fish.",
+        "key_results": [
+          {
+            "label": "Parasite taxa: goby vs native fish",
+            "finding": "8 helminth taxa in the goby, against 25 in logperch and 24 in spottail shiner. Gobies had fewer at every site.",
+            "stat": "P < 0.0001 for taxa per fish",
+            "direction": "supports",
+            "quote": "8 helminth taxa found in the round goby were larval forms",
+            "loc": {"page": 373, "section": "Results", "figure": "Fig. 4a", "table": "Table 2"},
+            "data": [
+              {"site": "Sorel", "round_goby": 7, "logperch": 18, "spottail_shiner": 18},
+              {"site": "Îlet Vert", "round_goby": 5, "logperch": 20, "spottail_shiner": 14},
+              {"site": "Îles de la Paix", "round_goby": 4, "logperch": 17, "spottail_shiner": 14}
+            ]
+          },
+          {
+            "label": "Parasites per fish: goby vs native fish",
+            "finding": "Gobies carried about 2 parasites per fish or fewer; logperch carried up to 18 times as many.",
+            "stat": "P < 0.0001",
+            "direction": "supports",
+            "quote": "infected by consistently and significantly lower numbers of helminths than either the logperch or the spottail shiner, at each site",
+            "loc": {"page": 374, "section": "Results", "figure": "Fig. 4b"}
+          },
+          {
+            "label": "Prevalence: goby vs native fish",
+            "finding": "47–73% of gobies were infected, against 96–100% of native fish.",
+            "direction": "supports",
+            "quote": "Of the 90 round gobies examined, around half were infected by helminth parasites",
+            "loc": {"page": 373, "section": "Results"}
+          },
+          {
+            "label": "Parasite richness over 15 years",
+            "finding": "In Lake St. Clair, helminth taxa rose from 6 to 15, and species per goby from 1.19 to 3.00.",
+            "stat": "P < 0.0001 for species per fish",
+            "direction": "questions",
+            "quote": "In 2009, the 42 round gobies were infected by a total of 15 helminth taxa whereas in 1994, 6 helminth taxa were found",
+            "loc": {"page": 374, "section": "Results", "table": "Table 3"},
+            "data": [
+              {"year": 1994, "taxa_total": 6, "species_per_fish": 1.19, "sem": 0.11, "fish_examined": 62},
+              {"year": 2009, "taxa_total": 15, "species_per_fish": 3.00, "sem": 0.16, "fish_examined": 42}
+            ]
+          },
+          {
+            "label": "Parasites per fish over 15 years",
+            "finding": "The mean number of helminths per goby almost doubled.",
+            "stat": "P < 0.05",
+            "direction": "questions",
+            "quote": "almost doubled between 1994 and 2009",
+            "loc": {"page": 374, "section": "Results", "figure": "Fig. 6"}
+          },
+          {
+            "label": "Parasites and body condition",
+            "finding": "No link between parasite load and condition in the goby. Gobies had very few parasites, so an effect would be hard to detect.",
+            "stat": "ρ = 0.10, P = 0.3476",
+            "direction": "neutral",
+            "quote": "of individual taxa was observed in the round goby. All relationships tested were not significant",
+            "loc": {"page": 374, "section": "Results"}
+          }
+        ],
+        "limitations": [
+          {
+            "text": "No native fish was followed over the same period, so time since invasion is not isolated as the cause.",
+            "quote": "the strict demonstration of a time-driven accumulation of parasites would have required following parasite infections over years in a native fish",
+            "loc": {"page": 381, "section": "Discussion"}
+          },
+          {
+            "text": "An earlier study of the same lake (Kvach & Stepien 2008) found no increase; the authors point to its small sample.",
+            "quote": "found no trend toward increasing round goby parasitism in the Great Lakes over years",
+            "loc": {"page": 381, "section": "Discussion"}
+          }
+        ]
+      },
+
+      "verified": false,
+      "notes": [
+        "The sheet has one row for this paper (ANI, invader vs native fish, Supported). It does not record the 1994–2009 comparison, which is where the paper qualifies enemy release.",
+        "The paper also correlates body condition with parasite load (p. 374), which touches ER.performance. The sheet does not record this either, and the result is inconclusive.",
+        "The abstract says parasite abundance 'more than doubled' within 15 years; the Results say it 'almost doubled' (p. 374). We follow the Results.",
+        "The text gives 267 fish for the river comparison; the sample sizes in Table 1 add up to 266."
+      ]
     }
   ],
 
