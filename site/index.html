@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enemy release in fresh water: three studies compared</title>
+  <meta name="description" content="How three freshwater studies interpret, measure and test the Enemy Release Hypothesis, with every claim traced to its source.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js" integrity="sha384-CjloA8y00+1SDAUkjs099PVfnY2KmDC2BZnws9kh8D/lX1s46w6EPhpXdqMfjK6i" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin="anonymous"></script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <header class="page-header">
+    <h1>Three studies test “enemy release” in fresh water. They do not test the same claim.</h1>
+    <p class="lead">The Enemy Release Hypothesis says: <q id="definition"></q> This page compares how three papers on introduced freshwater fish state it, measure it and judge it.</p>
+    <nav aria-label="Sections">
+      <a href="#claims">Claims tested</a>
+      <a href="#compare">Compare studies</a>
+      <a href="#differences">Differences</a>
+      <a href="#sites">Study sites</a>
+      <a href="https://github.com/HaroonMH/ecoaire-erh-explorer">Code and data</a>
+    </nav>
+  </header>
+
+  <main>
+    <p id="load-error" class="notice" role="alert" hidden></p>
+
+    <aside id="guide" class="guide" hidden>
+      <ol>
+        <li>See which part of the hypothesis each study tests.</li>
+        <li>Compare the studies, and select any entry to read the quote and page behind it.</li>
+        <li>Check which differences are only about measurement and which change the meaning.</li>
+      </ol>
+      <button type="button" id="guide-close">Got it</button>
+    </aside>
+
+    <section id="claims" aria-labelledby="claims-title">
+      <h2 id="claims-title">Which part of the hypothesis does each study test?</h2>
+      <p class="intro">Experts at Hi Knowledge sorted 163 publications by the claim they test. Far more ask whether invaders <em>lose enemies</em> than whether that loss <em>helps them</em>. Select a claim to see the studies behind it.</p>
+      <div class="claims-layout">
+        <div>
+          <div id="verdict-legend" class="legend"></div>
+          <div id="hierarchy"></div>
+          <p class="footnote">Bars show the number of publications. One publication can count under several claims, so the rows do not add up.</p>
+        </div>
+        <div id="claim-detail" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="compare" aria-labelledby="compare-title">
+      <h2 id="compare-title">Compare the studies</h2>
+      <p class="intro">Select any entry to see the quote and its place in the paper.</p>
+      <div id="filters" class="filters"></div>
+      <div id="matrix"></div>
+    </section>
+
+    <section id="differences" aria-labelledby="differences-title">
+      <h2 id="differences-title">Different measurement, or different meaning?</h2>
+      <p class="intro">A <strong>meaning</strong> difference means the studies test different claims. A <strong>measurement</strong> difference means they test the same claim in different ways.</p>
+      <div id="difference-filter" class="segmented" role="group" aria-label="Show differences in"></div>
+      <div id="difference-list"></div>
+    </section>
+
+    <section id="sites" aria-labelledby="sites-title">
+      <h2 id="sites-title">Where the studies took place</h2>
+      <div class="sites-layout">
+        <div id="map" aria-label="Map of study sites"></div>
+        <div id="site-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <h2>Publications</h2>
+    <ul id="references"></ul>
+    <p id="verification"></p>
+    <p>Hypothesis, claim hierarchy and publication counts: <a href="https://v2020.hi-knowledge.org/invasion-biology/">Hi Knowledge</a>, based on Jeschke &amp; Heger (2018), <cite>Invasion Biology: Hypotheses and Evidence</cite>.</p>
+  </footer>
+
+  <dialog id="drawer" aria-labelledby="drawer-title"></dialog>
+  <noscript><p class="notice">This page needs JavaScript to show the comparison.</p></noscript>
+</body>
+</html>

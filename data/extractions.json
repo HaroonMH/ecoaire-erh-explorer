@@ -147,6 +147,20 @@
           "Gobio gobio", "Gasterosteus aculeatus", "Gymnocephalus cernus"
         ],
         "enemies": "Fish parasites detectable by routine post-mortem microscopy (myxosporidia excluded).",
+        "species_sources": {
+          "invaders": {
+            "quote": "that were used in the study were European catfish Silurus glanis, pumpkinseed Lepomis gibbosus, topmouth gudgeon Pseudorasbora parva",
+            "loc": {"page": 2236, "section": "Methods: Non-native fish species"}
+          },
+          "natives": {
+            "quote": "1 Scardinius erythropthalmus; 2 Cyprinus carpio; 3 Perca fluviatilis; 4 Barbus barbus; 5 Anguilla anguilla",
+            "loc": {"page": 2241, "section": "Results", "table": "Table 3"}
+          },
+          "enemies": {
+            "quote": "are seldom reported in studies, their data were removed from the data set entirely",
+            "loc": {"page": 2238, "section": "Methods: Data collection"}
+          }
+        },
         "locations": [
           {
             "name": "Lowland lentic waters, England and Wales",
@@ -422,6 +436,20 @@
         "invaders": ["Cichla piquiti (tucunaré)"],
         "natives": ["Hoplias malabaricus", "Raphiodon vulpinus"],
         "enemies": "Internal parasites: eye flukes and other digeneans, cestodes and nematodes.",
+        "species_sources": {
+          "invaders": {
+            "quote": "Here, we tested the ERH for the tucunaré, Cichla piquiti (Cichlidae), in two Brazilian basins",
+            "loc": {"page": 280, "section": "Introduction"}
+          },
+          "natives": {
+            "quote": "Hoplias malabaricus (Erythrinidae) and Raphiodon vulpinus (Cynodontidae)",
+            "loc": {"page": 280, "section": "Introduction"}
+          },
+          "enemies": {
+            "quote": "Ten species of endoparasites were identified, and five species were present in hosts from both localities",
+            "loc": {"page": 282, "section": "Results", "table": "Table 1"}
+          }
+        },
         "locations": [
           {
             "name": "Lajeado reservoir, Tocantins River",
@@ -714,6 +742,20 @@
         "invaders": ["Neogobius melanostomus (round goby)"],
         "natives": ["Percina caprodes (logperch)", "Notropis hudsonius (spottail shiner)"],
         "enemies": "Helminth parasites (flukes, acanthocephalans, nematodes, cestodes, monogeneans).",
+        "species_sources": {
+          "invaders": {
+            "quote": "Using the round goby (Neogobius melanostomus) as a model species in the St. Lawrence River-Great Lakes basin",
+            "loc": {"page": 369, "section": "Introduction"}
+          },
+          "natives": {
+            "quote": "the logperch (Percina caprodes) and the spottail shiner (Notropis hudsonius), in recently invaded areas of the St. Lawrence River",
+            "loc": {"page": 369, "section": "Introduction"}
+          },
+          "enemies": {
+            "quote": "examined for helminth parasites using a dissecting microscope",
+            "loc": {"page": 371, "section": "Methods: Parasitological examination"}
+          }
+        },
         "locations": [
           {
             "name": "Îlet Vert, St. Lawrence River",

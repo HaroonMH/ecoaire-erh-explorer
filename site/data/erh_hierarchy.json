@@ -1,0 +1,87 @@
+{
+  "source": {
+    "sheet": "data/raw/Hi-K_Enemy_release.xlsx (sheet 'Relevant papers')",
+    "website": "https://v2020.hi-knowledge.org/invasion-biology/",
+    "book": "Jeschke JM, Heger T (eds) 2018. Invasion Biology: Hypotheses and Evidence. CABI."
+  },
+  "counting_rule": "One count per distinct publication (authors, year, title) per node; mixed verdicts count as Undecided; parents include their children.",
+  "code_legend": {
+    "P (prefix)": "indicator is host performance",
+    "HA": "aliens compared between native and invaded range",
+    "AN": "aliens compared with native species",
+    "INi": "invasive compared with non-invasive aliens",
+    "A": "only aliens studied",
+    "I (suffix)": "indicator is infestation (enemy load)",
+    "D (suffix)": "indicator is damage caused by enemies",
+    "s / g (last letter)": "specialist / generalist enemies"
+  },
+  "nodes": [
+    {
+      "id": "ER",
+      "parent": null,
+      "label": "Enemy release hypothesis",
+      "definition": "The absence of enemies in the exotic range is a cause of invasion success.",
+      "counts": {
+        "total": 163,
+        "Supported": 66,
+        "Questioned": 43,
+        "Undecided": 54
+      }
+    },
+    {
+      "id": "ER.release",
+      "parent": "ER",
+      "label": "Invaders are released from enemies",
+      "counts": {
+        "total": 140,
+        "Supported": 67,
+        "Questioned": 35,
+        "Undecided": 38
+      }
+    },
+    {
+      "id": "ER.release.specialist",
+      "parent": "ER.release",
+      "label": "Invaders are released from specialist enemies",
+      "counts": {
+        "total": 14,
+        "Supported": 7,
+        "Questioned": 4,
+        "Undecided": 3
+      }
+    },
+    {
+      "id": "ER.release.generalist",
+      "parent": "ER.release",
+      "label": "Invaders are released from generalist enemies",
+      "counts": {
+        "total": 6,
+        "Supported": 0,
+        "Questioned": 6,
+        "Undecided": 0
+      }
+    },
+    {
+      "id": "ER.performance",
+      "parent": "ER",
+      "label": "Invaders show enhanced performance if released from enemies",
+      "counts": {
+        "total": 50,
+        "Supported": 12,
+        "Questioned": 27,
+        "Undecided": 11
+      }
+    },
+    {
+      "id": "ER.performance.generalist",
+      "parent": "ER.performance",
+      "label": "Invaders show enhanced performance if released from generalist enemies",
+      "counts": {
+        "total": 6,
+        "Supported": 2,
+        "Questioned": 2,
+        "Undecided": 2
+      }
+    }
+  ]
+}

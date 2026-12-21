@@ -143,11 +143,17 @@
 
         "C": {
           "type": "object",
-          "required": ["invaders", "natives", "enemies", "locations", "habitat", "time_since_invasion", "conditions"],
+          "required": ["invaders", "natives", "enemies", "species_sources", "locations", "habitat", "time_since_invasion", "conditions"],
           "properties": {
             "invaders": {"type": "array", "items": {"type": "string"}},
             "natives": {"type": "array", "items": {"type": "string"}},
             "enemies": {"type": "string"},
+            "species_sources": {
+              "description": "Where the invaders, natives and enemies above are named in the paper.",
+              "type": "object",
+              "required": ["invaders", "natives", "enemies"],
+              "additionalProperties": {"$ref": "#/$defs/evidenced"}
+            },
             "locations": {
               "type": "array",
               "items": {
