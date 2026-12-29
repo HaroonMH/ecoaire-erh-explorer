@@ -7,9 +7,9 @@ import { state, subscribe, update } from "./state.js";
 
 // Groups shown in the table. The source panel also lists the remaining ones.
 const ROWS = {
-  H: ["Hypothesis as used", "Claims tested", "How the authors read it"],
-  O: ["Compared", "Measured", "Not measured"],
-  C: ["Invader", "Native species compared", "Sites", "Time since invasion"],
+  H: ["Hypothesis as used", "Claims tested", "Part of the hierarchy tested", "How the authors read it"],
+  O: ["Compared", "Measured", "Not measured", "Sampling"],
+  C: ["Invader", "Native species compared", "Sites", "Habitat", "Time since invasion", "Other conditions"],
   E: ["Results", "Limitations"],
 };
 
@@ -50,7 +50,7 @@ export function initMatrix(studies, differences) {
         el("th", { colspan: studies.length + 1, scope: "colgroup" }, el("span", { class: "letter" }, dim), `${name} `, el("span", { class: "muted" }, question))),
     ];
     if (dim === "E") {
-      rows.push(el("tr", {}, el("th", { scope: "row" }, "Overall, our reading"),
+      rows.push(el("tr", {}, el("th", { scope: "row" }, "Overall, my reading"),
         studies.map((s) => cell(s, el("div", { class: "overall" }, verdict(s.E.our_classification), el("p", {}, s.E.rationale))))));
     }
     for (const group of ROWS[dim]) {

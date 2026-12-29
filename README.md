@@ -108,10 +108,11 @@ screenshots/            images in this README
 
 ## Use of AI tools
 
-| Tool | What it did | What a person checked |
-|---|---|---|
-| Claude (claude.ai) | Literature scan, task analysis and project plan | The plan and the choice of hypothesis |
-| Claude Code | Wrote the scripts, the app and the deploy workflow | The app and its code |
-| Claude Code | Drafted the three H–O–C–E records and the differences, then re-checked them against the papers | Every entry against the PDFs (in progress) |
+I used Claude and Claude Code for help with planning, coding and analysis, including drafting the extracted records.
+
 
 The quote check in `scripts/validate.py` is automatic and does not depend on any AI tool.
+
+## Licence
+
+The code is under the [MIT Licence](LICENSE). It does not cover third-party material: the Hi Knowledge sheet and the data taken from it, the quotes from the papers, and Sheath et al. (2015), which is CC BY 4.0.

@@ -50,7 +50,7 @@ export function initHierarchy(hierarchy, studies) {
       el("p", { class: "muted" }, `Mainly tests: ${main.label}`),
       el("p", {}, study.hoh_node.justification, " ",
         el("button", { type: "button", class: "link", onclick: () => update(openAt(`${study.id}.hoh_node`)) }, "See source")),
-      el("p", { class: "verdict-line" }, "Our reading: ", verdict(study.E.our_classification)),
+      el("p", { class: "verdict-line" }, "My reading: ", verdict(study.E.our_classification)),
       el("p", { class: "verdict-line" }, "Expert sheet: ",
         study.hik.rows.map((r) => el("span", { title: `Row ${r.excel_row}, code ${r.code}` },
           verdict(r.verdict), ` (${r.node.startsWith("ER.performance") ? "performance" : "release"}, row ${r.excel_row})`))));

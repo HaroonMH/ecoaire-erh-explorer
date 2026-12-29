@@ -290,7 +290,7 @@
         "The Hi Knowledge sheet codes this study only as HAI (native vs invaded range). The paper also compares non-native with sympatric native fish (Table 3, Fig. 2), a community-scale test the sheet does not record.",
         "Gap between H and O: the introduction frames ERH as parasite loss enhancing establishment, and the conclusion links release to establishment success, but only parasite presence was recorded. The study therefore tests ER.release, not ER.performance.",
         "Native-range data are literature parasite lists (10–25 studies per species); introduced-range data are mostly Environment Agency surveys. Richness was divided by study effort to make the ranges comparable.",
-        "Common carp (Cyprinus carpio) is listed among the sympatric native fish in Table 3 (p. 2241), but the Methods call it a non-native fish omitted from the study (p. 2237). We list it as the paper's Table 3 does."
+        "Common carp (Cyprinus carpio) is listed among the sympatric native fish in Table 3 (p. 2241), but the Methods call it a non-native fish omitted from the study (p. 2237). I list it as the paper's Table 3 does."
       ]
     },
 
@@ -586,12 +586,12 @@
 
       "verified": false,
       "notes": [
-        "Our caution, not the authors': S. megalodiscus infected 58% of 24 fish in the native river but only 11% of 27 (about 3 fish) in the invaded river (Table 1, p. 283). The missing effect there may reflect too few infected fish. The authors use that same argument to discount the eye-fluke result (p. 286).",
+        "My caution, not the authors': S. megalodiscus infected 58% of 24 fish in the native river but only 11% of 27 (about 3 fish) in the invaded river (Table 1, p. 283). The missing effect there may reflect too few infected fish. The authors use that same argument to discount the eye-fluke result (p. 286).",
         "The sheet scores the performance row as Supported, although mean body condition did not differ between rivers (p. 286). The support rests on the parasite–condition link, not on better performance as such.",
         "The paper prints the Lajeado latitude as 10°66′55″ S, which is not a valid coordinate (minutes above 59), so no coordinates are recorded for that site.",
         "The abstract counts nine parasite species and the Results ten; the tenth is a single Sphincterodiplostomum specimen treated as accidental (p. 282).",
         "Eye flukes (Austrodiplostomum) were also linked to poorer condition only in the native river (t = −2.19, P = 0.035, p. 282). The authors discount this because only three fish were infected, with one larva each (p. 286).",
-        "The printed eye-fluke statistic, U = 1656.5 (p. 282), is larger than the maximum possible for 27 vs 27 fish (27 × 27 = 729). We report it as printed; the sample size or the statistic may be misreported."
+        "The printed eye-fluke statistic, U = 1656.5 (p. 282), is larger than the maximum possible for 27 vs 27 fish (27 × 27 = 729). I report it as printed; the sample size or the statistic may be misreported."
       ]
     },
 
@@ -906,7 +906,7 @@
       "notes": [
         "The sheet has one row for this paper (ANI, invader vs native fish, Supported). It does not record the 1994–2009 comparison, which is where the paper qualifies enemy release.",
         "The paper also correlates body condition with parasite load (p. 374), which touches ER.performance. The sheet does not record this either, and the result is inconclusive.",
-        "The abstract says parasite abundance 'more than doubled' within 15 years; the Results say it 'almost doubled' (p. 374). We follow the Results.",
+        "The abstract says parasite abundance 'more than doubled' within 15 years; the Results say it 'almost doubled' (p. 374). I follow the Results.",
         "The text gives 267 fish for the river comparison; the sample sizes in Table 1 add up to 266."
       ]
     }
@@ -1020,7 +1020,7 @@
         "gendron2012": "Native fish at the same sites, and the same lake 15 years earlier."
       },
       "rationale": "Native range and native neighbours are two baselines for the same claim, that invaders carry fewer enemies.",
-      "caveat": "Borderline. Fewer parasites than at home and fewer than the neighbours can be read as two claims, and only the second bears directly on competition. We follow the Hi Knowledge hierarchy, which puts both under 'released from enemies'.",
+      "caveat": "Borderline. Fewer parasites than at home and fewer than the neighbours can be read as two claims, and only the second bears directly on competition. I follow the Hi Knowledge hierarchy, which puts both under 'released from enemies'.",
       "fields": [
         "sheath2015.O.comparisons[0]",
         "sheath2015.O.comparisons[1]",
