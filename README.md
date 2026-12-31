@@ -60,7 +60,7 @@ Every value has a verbatim quote of at most 25 words and its location (page, sec
 
 **Measurement vs meaning.** A difference is a **meaning** difference when the studies test different claims, for example "invaders lose their parasites" vs "invaders suffer less from their parasites". It is a **measurement** difference when they test the same claim with a different baseline, metric, unit or data source. Each difference lists the extracted values it rests on. One case is borderline (comparing with the native range vs with native neighbours) and is marked as such.
 
-**Checks.** The records were drafted with AI assistance and then re-checked against the papers for correctness, completeness, and whether each number was attached to the right fish, site and test. That re-check found and fixed several errors. A final human check of every entry against the PDFs is in progress.
+**Checks.** The records were drafted with AI assistance and then re-checked against the papers for correctness, completeness, and whether each number was attached to the right fish, site and test. That re-check found and fixed several errors. I then checked every entry against the PDFs by hand.
 
 **Limitations.** Three papers cannot represent the literature on this hypothesis. Labelling a result as supporting or questioning involves judgment, so the quote is always shown next to the label. Quotes are short for copyright reasons, so the full context is in the papers.
 

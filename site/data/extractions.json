@@ -285,7 +285,7 @@
         ]
       },
 
-      "verified": false,
+      "verified": true,
       "notes": [
         "The Hi Knowledge sheet codes this study only as HAI (native vs invaded range). The paper also compares non-native with sympatric native fish (Table 3, Fig. 2), a community-scale test the sheet does not record.",
         "Gap between H and O: the introduction frames ERH as parasite loss enhancing establishment, and the conclusion links release to establishment success, but only parasite presence was recorded. The study therefore tests ER.release, not ER.performance.",
@@ -584,7 +584,7 @@
         ]
       },
 
-      "verified": false,
+      "verified": true,
       "notes": [
         "My caution, not the authors': S. megalodiscus infected 58% of 24 fish in the native river but only 11% of 27 (about 3 fish) in the invaded river (Table 1, p. 283). The missing effect there may reflect too few infected fish. The authors use that same argument to discount the eye-fluke result (p. 286).",
         "The sheet scores the performance row as Supported, although mean body condition did not differ between rivers (p. 286). The support rests on the parasite–condition link, not on better performance as such.",
@@ -902,7 +902,7 @@
         ]
       },
 
-      "verified": false,
+      "verified": true,
       "notes": [
         "The sheet has one row for this paper (ANI, invader vs native fish, Supported). It does not record the 1994–2009 comparison, which is where the paper qualifies enemy release.",
         "The paper also correlates body condition with parasite load (p. 374), which touches ER.performance. The sheet does not record this either, and the result is inconclusive.",
